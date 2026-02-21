@@ -1,0 +1,10 @@
+@component('master.index')
+        @include('header')
+        @include('services')
+        @include('pricess')
+        @include('consultants')
+        @include('tools')
+        @include('sales')
+        @include('blog')
+        @include('cta')
+@endcomponent
